@@ -191,7 +191,167 @@
     </div>
   </section>
 
+  <!-- Seção 4: Blog e notícias -->
+  <section id="blog">
+    <h2>Blog e central de notícias</h2>
+
+    <div class="barra-blog">
+      <div class="busca">
+        <label for="busca-blog" class="oculto">Pesquisar no blog</label>
+        <input type="search" id="busca-blog" name="busca" placeholder="Pesquisar artigos...">
+      </div>
+      <nav aria-label="Categorias do blog">
+        <ul class="lista-categorias">
+          <li><a href="#blog">Todos</a></li>
+          <li><a href="#blog">Cloud</a></li>
+          <li><a href="#blog">IA</a></li>
+          <li><a href="#blog">Segurança</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="grade-blog">
+      <article class="artigo">
+        <div class="artigo-imagem">
+          <img src="img/blog-cloud.webp" alt="Gráfico estilizado de custos em nuvem" width="640" height="400">
+          <span class="selo-categoria">Cloud</span>
+        </div>
+        <div class="artigo-corpo">
+          <p class="meta"><time datetime="2026-11-18">18 de novembro de 2026</time> · <span class="autor">Rafael Moreira</span></p>
+          <h3>Cinco formas de cortar a conta de nuvem sem perder desempenho</h3>
+          <p>Dimensionamento, instâncias reservadas e descarte de recursos ociosos podem reduzir até 30% do gasto mensal.</p>
+          <a href="#blog">Ler artigo completo</a>
+        </div>
+      </article>
+      <article class="artigo">
+        <div class="artigo-imagem">
+          <img src="img/blog-ia.webp" alt="Ilustração de assistente virtual com balões de conversa" width="640" height="400">
+          <span class="selo-categoria">IA</span>
+        </div>
+        <div class="artigo-corpo">
+          <p class="meta"><time datetime="2026-11-05">5 de novembro de 2026</time> · <span class="autor">Helena Duarte</span></p>
+          <h3>Por onde começar com IA generativa na sua empresa</h3>
+          <p>Antes de escolher o modelo, mapeie o processo que mais consome tempo e defina como medir o ganho.</p>
+          <a href="#blog">Ler artigo completo</a>
+        </div>
+      </article>
+      <article class="artigo">
+        <div class="artigo-imagem">
+          <img src="img/blog-seguranca.webp" alt="Ilustração de cadeado sobre malha de dados" width="640" height="400">
+          <span class="selo-categoria">Segurança</span>
+        </div>
+        <div class="artigo-corpo">
+          <p class="meta"><time datetime="2026-10-22">22 de outubro de 2026</time> · <span class="autor">Camila Andrade</span></p>
+          <h3>LGPD na prática: o que revisar nos seus sistemas ainda este ano</h3>
+          <p>Um roteiro curto para mapear dados pessoais, revisar acessos e registrar o consentimento corretamente.</p>
+          <a href="#blog">Ler artigo completo</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Seção 5: Contato e localização -->
+  <section id="contato">
+    <h2>Contato e localização</h2>
+    <div class="grade-contato">
+      <form action="#contato" method="post">
+        <fieldset>
+          <legend>Fale com a nossa equipe</legend>
+
+          <div class="campo">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" autocomplete="name" required>
+          </div>
+          <div class="campo">
+            <label for="email">E-mail institucional</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+          <div class="campo">
+            <label for="telefone">Telefone / WhatsApp</label>
+            <input type="tel" id="telefone" name="telefone" autocomplete="tel" required>
+          </div>
+          <div class="campo">
+            <label for="assunto">Assunto do atendimento</label>
+            <select id="assunto" name="assunto" required>
+              <option value="">Selecione um assunto</option>
+              <option value="cloud">Cloud e infraestrutura</option>
+              <option value="ia">Inteligência artificial</option>
+              <option value="seguranca">Cibersegurança</option>
+              <option value="comercial">Proposta comercial</option>
+              <option value="outro">Outro assunto</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="mensagem">Mensagem detalhada</label>
+            <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+          </div>
+          <div class="campo campo-aceite">
+            <input type="checkbox" id="aceite" name="aceite" required>
+            <label for="aceite">Li e aceito a política de privacidade da TechNova.</label>
+          </div>
+          <button type="submit" class="botao-cta">Enviar mensagem</button>
+        </fieldset>
+      </form>
+
+      <aside>
+        <h3>Onde estamos</h3>
+        <address>
+          <strong>TechNova Solutions</strong><br>
+          Av. Paulista, 1000, 12º andar<br>
+          Bela Vista, São Paulo - SP, 01310-100<br>
+          Tel.: <a href="tel:+551130000000">(11) 3000-0000</a><br>
+          E-mail: <a href="mailto:contato@technova.com.br">contato@technova.com.br</a>
+        </address>
+        <iframe title="Mapa da localização da TechNova na Avenida Paulista" src="https://www.openstreetmap.org/export/embed.html?bbox=-46.6620%2C-23.5700%2C-46.6490%2C-23.5600&amp;layer=mapnik" width="400" height="300" loading="lazy"></iframe>
+      </aside>
+    </div>
+  </section>
+
   </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="rodape-topo">
+      <p>&copy; 2026 TechNova Solutions. Todos os direitos reservados.</p>
+      <nav aria-label="Links úteis">
+        <ul>
+          <li><a href="#sobre">Quem somos</a></li>
+          <li><a href="#servicos">Planos</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contato">Fale conosco</a></li>
+        </ul>
+      </nav>
+      <ul class="redes">
+        <li>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg class="icone-rede" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg class="icone-rede" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg class="icone-rede" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+              <path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"></path>
+              <line x1="17.5" y1="6.5" x2="17.5" y2="6.5"></line>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <p class="voltar"><a href="#topo">↑ Voltar ao Topo</a></p>
+  </footer>
 
 </body>
 </html>
