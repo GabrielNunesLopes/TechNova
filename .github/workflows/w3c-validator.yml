@@ -1,0 +1,18 @@
+name: Validacao W3C
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o repositorio
+        uses: actions/checkout@v4
+
+      - name: Validar HTML5 e CSS3
+        uses: Cyb3r-Jak3/html5validator-action@v7
+        with:
+          root: .
+          css: true
