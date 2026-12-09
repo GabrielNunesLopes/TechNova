@@ -21,3 +21,5 @@ A cada push na branch `main`, o workflow `.github/workflows/w3c-validator.yml` v
 - Formulários Validados (validação nativa com `required`)
 - Otimização Gráfica (`.webp` + SVG Inline)
 - CSS3 Moderno (variáveis, grid, flexbox, `scroll-snap` e `position: sticky`)
+- JavaScript leve (menu mobile, link ativo na navegação, busca e filtro do blog, confirmação do formulário)
+- Layout responsivo (desktop, tablet e celular) e respeito a `prefers-reduced-motion`
